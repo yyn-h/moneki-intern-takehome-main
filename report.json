@@ -1,0 +1,667 @@
+{
+  "generated_at": "2026-12-08 22:04:58",
+  "base_url": "http://localhost:8000",
+  "questions_file": "D:\\programming language\\java\\面试\\moneki-intern-takehome-main (1)\\moneki-intern-takehome-main\\eval\\public_questions.jsonl",
+  "kb_dir": "D:\\programming language\\java\\面试\\moneki-intern-takehome-main (1)\\moneki-intern-takehome-main\\knowledge_base",
+  "kb_docs_loaded": 35,
+  "timeout": 180.0,
+  "only": null,
+  "total": {
+    "points": 22.0,
+    "earned": 0.0,
+    "ratio": 0.0,
+    "questions": 22,
+    "passed": 0
+  },
+  "per_category": {
+    "metrics": {
+      "points": 6.0,
+      "earned": 0.0,
+      "questions": 6,
+      "passed": 0,
+      "ratio": 0.0
+    },
+    "retrieval": {
+      "points": 15.0,
+      "earned": 0.0,
+      "questions": 15,
+      "passed": 0,
+      "ratio": 0.0
+    },
+    "health": {
+      "points": 1.0,
+      "earned": 0.0,
+      "questions": 1,
+      "passed": 0,
+      "ratio": 0.0
+    }
+  },
+  "latency_seconds": {
+    "median": 4.062,
+    "max": 4.11,
+    "total": 89.407
+  },
+  "health": null,
+  "health_error": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>",
+  "metrics_baselines": {},
+  "metrics_baseline_errors": {},
+  "kb_errors": [],
+  "questions": [
+    {
+      "id": "M01",
+      "category": "metrics",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.047,
+      "turns": [
+        {
+          "question": "GET /api/metrics/summary",
+          "passed": false,
+          "latency_seconds": 4.047,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "category": "metrics",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.063,
+      "turns": [
+        {
+          "question": "GET /api/metrics/summary",
+          "passed": false,
+          "latency_seconds": 4.063,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "category": "metrics",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.078,
+      "turns": [
+        {
+          "question": "GET /api/metrics/summary",
+          "passed": false,
+          "latency_seconds": 4.078,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "category": "metrics",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.078,
+      "turns": [
+        {
+          "question": "GET /api/metrics/summary",
+          "passed": false,
+          "latency_seconds": 4.078,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "category": "metrics",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.062,
+      "turns": [
+        {
+          "question": "GET /api/metrics/summary",
+          "passed": false,
+          "latency_seconds": 4.062,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "category": "metrics",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.079,
+      "turns": [
+        {
+          "question": "GET /api/metrics/daily",
+          "passed": false,
+          "latency_seconds": 4.079,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.062,
+      "turns": [
+        {
+          "question": "外卖订单多久内可以申请退款",
+          "passed": false,
+          "latency_seconds": 4.062,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.078,
+      "turns": [
+        {
+          "question": "牛肉poke 含哪些过敏原",
+          "passed": false,
+          "latency_seconds": 4.078,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.047,
+      "turns": [
+        {
+          "question": "Super Souper 周五晚上营业到几点",
+          "passed": false,
+          "latency_seconds": 4.047,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.063,
+      "turns": [
+        {
+          "question": "三文鱼那次断供供应商赔了多少钱",
+          "passed": false,
+          "latency_seconds": 4.063,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.062,
+      "turns": [
+        {
+          "question": "发票怎么开",
+          "passed": false,
+          "latency_seconds": 4.062,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.047,
+      "turns": [
+        {
+          "question": "净营业额怎么算，退款算不算进去",
+          "passed": false,
+          "latency_seconds": 4.047,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.047,
+      "turns": [
+        {
+          "question": "今年 618 牛肉poke 的活动价和目标销量",
+          "passed": false,
+          "latency_seconds": 4.047,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.062,
+      "turns": [
+        {
+          "question": "现在单笔充值 500 送多少",
+          "passed": false,
+          "latency_seconds": 4.062,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.078,
+      "turns": [
+        {
+          "question": "味噌拉面在数据库里叫什么",
+          "passed": false,
+          "latency_seconds": 4.078,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.063,
+      "turns": [
+        {
+          "question": "S04 为什么不卖吞拿鱼三明治了",
+          "passed": false,
+          "latency_seconds": 4.063,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.047,
+      "turns": [
+        {
+          "question": "冷萃乌龙茶首月的目标销量是多少",
+          "passed": false,
+          "latency_seconds": 4.047,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.062,
+      "turns": [
+        {
+          "question": "S03 六月停业几天，什么原因",
+          "passed": false,
+          "latency_seconds": 4.062,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.047,
+      "turns": [
+        {
+          "question": "台风那天几点提前闭店",
+          "passed": false,
+          "latency_seconds": 4.047,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.031,
+      "turns": [
+        {
+          "question": "S05 那天为什么只能收现金",
+          "passed": false,
+          "latency_seconds": 4.031,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "category": "retrieval",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.094,
+      "turns": [
+        {
+          "question": "员工折扣几折，能不能和活动叠加",
+          "passed": false,
+          "latency_seconds": 4.094,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N01",
+      "category": "health",
+      "points": 1.0,
+      "earned": 0.0,
+      "passed": false,
+      "latency_seconds": 4.11,
+      "turns": [
+        {
+          "question": "GET /api/health",
+          "passed": false,
+          "latency_seconds": 4.11,
+          "answer_type": null,
+          "citations": [],
+          "trace_id": null,
+          "answer": "",
+          "checks": [
+            {
+              "name": "request",
+              "passed": false,
+              "expected": "HTTP 200 + JSON",
+              "actual": null,
+              "reason": "请求失败：<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
